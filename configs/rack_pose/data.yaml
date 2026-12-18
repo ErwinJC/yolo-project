@@ -1,0 +1,8 @@
+# 模板；切分工具为每次数据集生成绑定实际路径的 data.yaml。
+path: /home/jing/project/Yolo-project/dataset/rack_pose/processed
+train: images/train
+val: images/val
+test: images/test
+names: {0: left_rack, 1: right_rack}
+kpt_shape: [7, 3]
+flip_idx: [0, 1, 2, 3, 4, 5, 6]

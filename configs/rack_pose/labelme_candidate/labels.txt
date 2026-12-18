@@ -1,0 +1,9 @@
+left_rack
+right_rack
+frame_top_front
+frame_top_rear
+frame_bottom_rear
+frame_bottom_front
+support_0
+support_1
+support_2

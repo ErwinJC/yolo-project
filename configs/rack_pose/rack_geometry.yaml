@@ -1,0 +1,21 @@
+# 用户提供的近似尺寸；未进行现场测量复核，不能用于毫米级验收。
+confirmed: false
+left_rack:
+  estimated_length_m: 1.0
+  estimated_height_m: 0.66
+  depth_m: null
+  keypoints_xyz_m: null
+right_rack:
+  estimated_length_m: 1.0
+  estimated_height_m: 0.66
+  depth_m: null
+  keypoints_xyz_m: null
+# 支撑间距有变化；未确定当次样本的实际值及测量基准。
+support_spacing_m: null
+support_spacing_estimate_range_m: [1.2, 1.3]
+# 用户确认杆子直接放在横梁上，没有卡槽。
+support_surface_type: flat_crossbar
+crossbar_width_m: 0.04
+rod_diameter_m: 0.032
+# 用户指定默认落在每条横梁的前后中点；尚未完成实测和碰撞验收。
+default_placement: crossbar_midpoint

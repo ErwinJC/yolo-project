@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Datasets & raw media
+dataset/
+面板/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model weights & training outputs
+models/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.cache
+*.log
+
+# Heavy report artifacts (keep markdown docs and helper scripts)
+reports/**
+!reports/**/
+!reports/**/*.md
+!reports/**/*.py
+!reports/**/*.sh
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

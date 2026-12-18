@@ -1,0 +1,14 @@
+{
+  "^(left_rack|right_rack)$": [
+    "missing_frame_top_front",
+    "missing_frame_top_rear",
+    "missing_frame_bottom_rear",
+    "missing_frame_bottom_front",
+    "missing_support_0",
+    "missing_support_1",
+    "missing_support_2"
+  ],
+  "^(frame_top_front|frame_top_rear|frame_bottom_rear|frame_bottom_front|support_0|support_1|support_2)$": [
+    "occluded"
+  ]
+}

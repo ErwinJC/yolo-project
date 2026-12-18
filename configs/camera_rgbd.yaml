@@ -1,0 +1,7 @@
+# 话题为计划值，使用前必须与现场发布者核对。
+rgb_topic: /aima/hal/sensor/rgbd_head_front/rgb_image
+depth_topic: /aima/hal/sensor/rgbd_head_front/depth_image
+camera_info_topic: /aima/hal/sensor/rgbd_head_front/rgb_camera_info
+depth_camera_info_topic: /aima/hal/sensor/rgbd_head_front/depth_camera_info
+max_sync_diff_ms: 50
+# 相机参数、深度单位、图像配准和目标坐标系需以实测确认。

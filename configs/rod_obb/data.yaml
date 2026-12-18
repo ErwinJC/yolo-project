@@ -1,0 +1,5 @@
+# 旧数据集保留原位，避免破坏已使用的路径。
+path: /home/jing/project/Yolo-project/dataset/yolo_obb
+train: images/train
+val: images/val
+names: {0: insulation_rod, 1: support_rack}

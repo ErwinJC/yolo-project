@@ -1,0 +1,12 @@
+# Ultralytics YOLO-OBB 数据集配置文件 (绝缘杆与支架检测)
+# 根路径支持绝对路径或相对于执行命令的相对路径
+path: /home/jing/project/Yolo-project/dataset/yolo_obb
+
+train: images/train
+val: images/val
+test: # 可选
+
+# 目标类别定义
+names:
+  0: insulation_rod # 绝缘杆 (核心目标)
+  1: support_rack   # 支架 (辅助空间定位，若不标可移除)
